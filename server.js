@@ -208,8 +208,8 @@ app.post('/api/notifications/send', async (req, res) => {
 });
 
 // Start Server
-app.listen(process.env.PORT || 4000, () => {
-  console.log(
-    `AquaPure API running on ${process.env.PORT || 4000}`
-  );
+const PORT = process.env.PORT || 4000;
+
+app.listen(PORT, '0.0.0.0', () => {
+  console.log(`AquaPure API running on ${PORT}`);
 });
