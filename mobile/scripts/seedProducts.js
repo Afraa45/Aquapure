@@ -1,0 +1,2 @@
+import { initializeApp, cert } from 'firebase-admin/app';import { getFirestore } from 'firebase-admin/firestore';import { products } from '../src/data.js';
+const raw=process.env.FIREBASE_SERVICE_ACCOUNT_JSON;if(!raw){console.error('Set FIREBASE_SERVICE_ACCOUNT_JSON to the service-account JSON string.');process.exit(1);}initializeApp({credential:cert(JSON.parse(raw))});const db=getFirestore();for(const p of products){await db.collection('products').doc(p.id).set({...p,createdAt:new Date()},{merge:true});}console.log(`Seeded ${products.length} AquaPure products.`);

@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "AquaPure",
+    "slug": "aquapure",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.aquapure.store",
+      "googleServicesFile": "./google-services.json"
+    },
+    "plugins": [
+      "@react-native-firebase/app",
+      "@react-native-firebase/messaging"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "33670852-668a-46d9-998e-c1d80fa61a6f"
+      }
+    }
+  }
+}
