@@ -2,6 +2,10 @@
 
 AquaPure is a mobile-based e-commerce and service management application designed for water purifier products. It provides separate experiences for customers and dealers, along with a web-based admin portal for managing products, orders, users, and service requests.
 
+## Mobile Application Technology
+
+The AquaPure mobile application was developed using **React Native with Expo** and JavaScript. Firebase Authentication and Cloud Firestore were used for authentication and database management.
+
 ## Technologies Used
 
 - React Native (Expo)
